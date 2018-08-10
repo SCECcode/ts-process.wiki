@@ -1,1 +1,1 @@
-Welcome to the ts-process wiki!
+Welcome to the ts-process, a ground motion time series processing toolset.
